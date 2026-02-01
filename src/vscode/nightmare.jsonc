@@ -6,52 +6,52 @@
     "focusBorder": "__TRANSPARENT",
     // Editor colors
     "editor.background": "__ANSI_BLACK",
-    "editor.foreground": "__ANSI_WHITE",
+    "editor.foreground": "__HIGH_EMPHASIS",
     "editorCursor.foreground": "__WHITE",
     "editorRuler.foreground": "__MEDIUM_EMPHASIS",
-    "editorLineNumber.activeForeground": "__ANSI_WHITE",
+    "editorLineNumber.activeForeground": "__HIGH_EMPHASIS",
     "editorLineNumber.foreground": "__MEDIUM_EMPHASIS",
     // Peek view colors
     // https://code.visualstudio.com/api/references/theme-color#peek-view-colors
     "peekView.border": "__UI_24_DP",
     "peekViewEditor.background": "__UI_08_DP",
     "peekViewResult.background": "__UI_12_DP",
-    "peekViewResult.fileForeground": "__ANSI_WHITE",
-    "peekViewResult.lineForeground": "__ANSI_WHITE",
+    "peekViewResult.fileForeground": "__HIGH_EMPHASIS",
+    "peekViewResult.lineForeground": "__HIGH_EMPHASIS",
     "peekViewTitle.background": "__UI_24_DP",
-    "peekViewTitleLabel.foreground": "__ANSI_WHITE",
+    "peekViewTitleLabel.foreground": "__HIGH_EMPHASIS",
     "peekViewTitleDescription.foreground": "__MEDIUM_EMPHASIS",
     // Title Bar colors
     // https://code.visualstudio.com/api/references/theme-color#title-bar-colors
     "titleBar.activeBackground": "__UI_24_DP",
-    "titleBar.activeForeground": "__ANSI_WHITE",
+    "titleBar.activeForeground": "__HIGH_EMPHASIS",
     "titleBar.inactiveBackground": "__UI_24_DP",
     "titleBar.inactiveForeground": "__MEDIUM_EMPHASIS",
     // Status Bar colors
     // https://code.visualstudio.com/api/references/theme-color#status-bar-colors
     "statusBar.background": "__UI_24_DP",
-    "statusBar.foreground": "__ANSI_WHITE",
+    "statusBar.foreground": "__HIGH_EMPHASIS",
     "statusBar.focusBorder": "__TRANSPARENT",
     "statusBar.border": "__TRANSPARENT",
     "statusBar.debuggingBackground": "__UI_24_DP",
-    "statusBar.debuggingForeground": "__ANSI_WHITE",
+    "statusBar.debuggingForeground": "__HIGH_EMPHASIS",
     "statusBar.debuggingBorder": "__TRANSPARENT",
     "statusBar.noFolderBackground": "__UI_24_DP",
-    "statusBar.noFolderForeground": "__ANSI_WHITE",
+    "statusBar.noFolderForeground": "__HIGH_EMPHASIS",
     "statusBar.noFolderBorder": "__TRANSPARENT",
     // Debug Icons colors
     // https://code.visualstudio.com/api/references/theme-color#editor-groups-tabs
     "debugConsole.errorForeground": "__ANSI_RED",
     "debugConsole.warningForeground": "__ANSI_YELLOW",
     "debugConsole.infoForeground": "__ANSI_GREEN",
-    "debugConsole.sourceForeground": "__ANSI_WHITE",
+    "debugConsole.sourceForeground": "__HIGH_EMPHASIS",
     // Editor Groups & Tabs
     // https://code.visualstudio.com/api/references/theme-color#editor-groups-tabs
     "editorGroupHeader.tabsBackground": "__UI_04_DP",
     "tab.activeBackground": "__UI_12_DP",
-    "tab.activeForeground": "__ANSI_WHITE",
+    "tab.activeForeground": "__HIGH_EMPHASIS",
     "tab.inactiveBackground": "__UI_04_DP",
-    "tab.inactiveForeground": "__ANSI_WHITE",
+    "tab.inactiveForeground": "__HIGH_EMPHASIS",
     "tab.activeModifiedBorder": "__ANSI_YELLOW",
     "tab.hoverBackground": "__UI_12_DP",
     // Breadcrumbs colors
@@ -61,23 +61,23 @@
     // Side Bar colors
     // https://code.visualstudio.com/api/references/theme-color#side-bar
     "sideBar.background": "__UI_03_DP",
-    "sideBar.foreground": "__ANSI_WHITE",
+    "sideBar.foreground": "__HIGH_EMPHASIS",
     "sideBarSectionHeader.background": "__UI_12_DP",
-    "sideBarSectionHeader.foreground": "__ANSI_WHITE",
+    "sideBarSectionHeader.foreground": "__HIGH_EMPHASIS",
     // Activity Bar colors
     // https://code.visualstudio.com/api/references/theme-color#activity-bar
     "activityBar.background": "__UI_24_DP",
-    "activityBar.foreground": "__ANSI_WHITE",
+    "activityBar.foreground": "__HIGH_EMPHASIS",
     "activityBar.inactiveForeground": "__MEDIUM_EMPHASIS",
-    "activityBar.activeBorder": "__ANSI_WHITE",
+    "activityBar.activeBorder": "__HIGH_EMPHASIS",
     // Panel Colors
     // https://code.visualstudio.com/api/references/theme-color#panel-colors
     "panel.background": "__UI_03_DP",
-    "panelTitle.activeForeground": "__ANSI_WHITE",
+    "panelTitle.activeForeground": "__HIGH_EMPHASIS",
     "panelTitle.inactiveForeground": "__MEDIUM_EMPHASIS",
-    "panelTitle.activeBorder": "__ANSI_WHITE",
+    "panelTitle.activeBorder": "__HIGH_EMPHASIS",
     // Terminal Colors
-    "terminal.foreground": "__ANSI_WHITE",
+    "terminal.foreground": "__HIGH_EMPHASIS",
     "terminal.background": "__ANSI_BLACK",
     "terminal.ansiBlack": "__ANSI_BLACK",
     "terminal.ansiBlue": "__ANSI_BLUE",
@@ -85,7 +85,7 @@
     "terminal.ansiGreen": "__ANSI_GREEN",
     "terminal.ansiMagenta": "__ANSI_MAGENTA",
     "terminal.ansiRed": "__ANSI_RED",
-    "terminal.ansiWhite": "__ANSI_WHITE",
+    "terminal.ansiWhite": "__HIGH_EMPHASIS",
     "terminal.ansiYellow": "__ANSI_YELLOW",
     "terminal.ansiBrightBlack": "__ANSI_BLACK",
     "terminal.ansiBrightBlue": "__ANSI_BLUE",
@@ -93,7 +93,7 @@
     "terminal.ansiBrightGreen": "__ANSI_GREEN",
     "terminal.ansiBrightMagenta": "__ANSI_MAGENTA",
     "terminal.ansiBrightRed": "__ANSI_RED",
-    "terminal.ansiBrightWhite": "__ANSI_WHITE",
+    "terminal.ansiBrightWhite": "__HIGH_EMPHASIS",
     "terminal.ansiBrightYellow": "__ANSI_YELLOW",
     "terminal.selectionBackground": "__ANSI_BLUE",
     "terminalCursor.foreground": "__WHITE"
@@ -156,7 +156,7 @@
       "name": "Variable",
       "scope": "variable",
       "settings": {
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -200,7 +200,7 @@
       "name": "String variable",
       "scope": "string variable",
       "settings": {
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -270,7 +270,7 @@
         "meta.tag entity"
       ],
       "settings": {
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -343,7 +343,7 @@
       "scope": ["meta.diff", "meta.diff.header"],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -403,7 +403,7 @@
         "punctuation.definition.tag"
       ],
       "settings": {
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -418,7 +418,7 @@
       "name": "LESS variables",
       "scope": "variable.other.less",
       "settings": {
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -477,7 +477,7 @@
       "name": "Coffee vars",
       "scope": "variable.assignment.coffee variable.assignment.coffee",
       "settings": {
-        "foreground": "__ANSI_WHITE"
+        "foreground": "__HIGH_EMPHASIS"
       }
     },
     {
@@ -549,28 +549,28 @@
       "foreground": "__ANSI_GREEN"
     },
     "variable": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     "variable.readonly": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     "variable.readonly:python": {
       "foreground": "__ANSI_MAGENTA"
     },
     "parameter": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     "property": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     "property.readonly": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     "enumMember": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     "event": {
-      "foreground": "__ANSI_WHITE"
+      "foreground": "__HIGH_EMPHASIS"
     },
     //TypeHint Patch, keep it to the bottom
     "*.typeHint": "__MEDIUM_EMPHASIS"
