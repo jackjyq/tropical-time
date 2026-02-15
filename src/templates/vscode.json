@@ -2,9 +2,9 @@
 	"$schema": "vscode://schemas/color-theme",
   "name": "{{ scheme_name }}",  
 {% if Dark_Theme %} 
-	"include": "../../src/static/vscode-themes/dark_modern.json",
+	"include": "../../src/static/vscode-themes/brogrammer_plus.json",
 {% else %}
-	"include": "../../src/static/vscode-themes/light_modern.json",
+	"include": "../../src/static/vscode-themes/github_light_default.json",
 {% endif %}
   "colors": {
     // Editor colors
