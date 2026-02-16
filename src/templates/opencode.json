@@ -13,10 +13,14 @@
     "foreground": "#{{ Foreground_Color.hex }}",
     "hint": "#{{ Hint_Text_Color.hex }}",
     "cursor": "#{{ Cursor_Color.hex }}",
-    "selection": "#{{ Selection_Color.hex }}"
+    "selection": "#{{ Selection_Color.hex }}",
+    "darkBgAlt": "#010409",
+    "darkBgPanel": "#161b22",
+    "lightBgAlt": "#f6f8fa",
+    "lightBgPanel": "#f0f3f6"
   },
   "theme": {
-    "primary": "cyan",
+    "primary": "blue",
     "secondary": "magenta",
     "accent": "cyan",
     "error": "red",
@@ -26,22 +30,76 @@
     "text": "foreground",
     "textMuted": "hint",
     "background": "background",
-    "backgroundElement": "none",
-    "diffAddedBg": "#9ccc2c33",
-    "diffRemovedBg": "#ff000033",
+    "backgroundPanel": {
+      "dark": "darkBgAlt",
+      "light": "lightBgAlt"
+    },
+    "backgroundElement": {
+      "dark": "darkBgPanel",
+      "light": "lightBgPanel"
+    },
+    "border": {
+      "dark": "#30363d",
+      "light": "#d0d7de"
+    },
+    "borderActive": "blue",
+    "borderSubtle": {
+      "dark": "#21262d",
+      "light": "#d8dee4"
+    },
+    "diffAdded": "green",
+    "diffRemoved": "red",
+    "diffContext": "hint",
+    "diffHunkHeader": "blue",
+    "diffHighlightAdded": {
+      "dark": "#3fb950",
+      "light": "#1a7f37"
+    },
+    "diffHighlightRemoved": {
+      "dark": "#f85149",
+      "light": "#cf222e"
+    },
+    "diffAddedBg": {
+      "dark": "#033a16",
+      "light": "#dafbe1"
+    },
+    "diffRemovedBg": {
+      "dark": "#67060c",
+      "light": "#ffebe9"
+    },
+    "diffContextBg": {
+      "dark": "darkBgAlt",
+      "light": "lightBgAlt"
+    },
+    "diffLineNumber": {
+      "dark": "#484f58",
+      "light": "#afb8c1"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "#033a16",
+      "light": "#dafbe1"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "#67060c",
+      "light": "#ffebe9"
+    },
     "markdownText": "foreground",
     "markdownHeading": "green",
     "markdownLink": "foreground",
     "markdownLinkText": "yellow",
-    "markdownCode":  "foreground",
+    "markdownCode": "foreground",
     "markdownBlockQuote": "hint",
     "markdownEmph": "foreground",
     "markdownStrong": "foreground",
+      "markdownHorizontalRule": {
+      "dark": "#30363d",
+      "light": "#d0d7de"
+    },
     "markdownListItem": "foreground",
     "markdownListEnumeration": "foreground",
     "markdownImage": "foreground",
     "markdownImageText": "yellow",
-    "markdownCodeBlock":"foreground",
+    "markdownCodeBlock": "foreground",
     "syntaxComment": "hint",
     "syntaxKeyword": "red",
     "syntaxFunction": "green",
