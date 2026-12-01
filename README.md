@@ -83,8 +83,11 @@ Here's how I use the themes:
 [![uv](https://img.shields.io/badge/uv-0.9%2B-purple)](https://docs.astral.sh/uv/)
 [![Node.js](https://img.shields.io/badge/node.js-24%2B-green)](https://nodejs.org/en/)
 [![just](https://img.shields.io/badge/just-1.34%2B-red)](https://github.com/casey/just)
+[![git-lfs](https://img.shields.io/badge/git--lfs-3.0%2B-blue)](https://git-lfs.com/)
 
 After install the above dependencies, run `just` to view available recipes.
+
+> **Note:** Wallpapers under `src/static/wallpaper/` and `src/static/wallpaper-eink/` are stored with [Git LFS](https://git-lfs.com/). Install `git-lfs` and run `git lfs install` before cloning, otherwise these images will appear as pointer files.
 
 ## 💡 Tips
 
